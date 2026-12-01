@@ -1,0 +1,156 @@
+body{background-color: black;
+     font-family: cursive;
+     text-align: center;
+}
+h1{color: rgb(114, 238, 247);
+    animation: aumentar 3s infinite;
+}
+@keyframes aumentar{
+    0%{transform: scale(1);}
+    50%{transform: scale(1.2);}
+    100%{transform: scale(1);}
+}
+h2{color: rgb(196, 30, 121);}
+h3{color: rgb(196, 30, 121);}
+p{color: white;}
+.card{
+    width: 250px;
+    padding: 20px;
+    background-color: darkblue;
+    border: 2px solid lightblue;
+    border-radius: 10px;
+    text-align: center;
+}
+.card:hover{
+    transform: scale(1.1);
+}
+.cards{
+    display: flex;
+    justify-content: center;
+    margin: 25px auto;
+    gap: 20px;
+}
+.cabeçalho{
+    padding: 30px;
+    text-align: center;
+    color: white;
+    background-color: darkblue;
+    border: none;
+    border-radius: 20px;
+}
+nav a {
+    padding: 10px 18px;
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+    text-decoration: none;
+    border: 3px solid white;
+    border-radius: 8px;
+    transition: 1.5s;
+}
+nav a:hover{
+    background-color: white;
+    color: darkblue;
+    border-radius: 15px;
+}
+nav a:active{
+    background-color: lightblue;
+    color: black;
+}
+table{
+    color: rgb(196, 30, 121);;
+    text-align: center;
+    width: 250px;
+    border-collapse: collapse;
+    box-shadow: 0 3px 10px grey;
+}
+table:hover{
+    transform: rotate(5deg);
+}
+td{
+    border: 1px solid dodgerblue;
+    background: darkblue;
+    padding: 20px;
+}
+th{
+    border: 1px solid dodgerblue;
+    background: lightblue;
+    color: darkblue(117, 21, 21, 0.863);
+    padding: 20px;
+}
+.card1{
+    width: 600px;
+    padding: 100px;
+    background-color: darkblue;
+    border: 2px solid lightblue;
+    border-radius: 10px;
+    text-align: center;
+}
+.card1 img{
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 10px;
+    background-color: darkblue;
+    transition: 0.5s;
+}
+.card1 img:hover{
+    height: 350px;
+}
+.caixa{
+    width: 500px;
+    height: 300px;
+    padding: 25px;
+    margin-left: 650px;
+    margin-right: 300px;
+    text-align: center;
+    border: 2px solid white;
+    background-color: darkblue;
+    overflow: auto;
+    border-radius: 10px;
+}
+ .tamanho{
+    width: 300px;
+    height: 250px;
+    transition: 0.5s;
+    border-radius: 10px;
+}
+.tamanho:hover{
+    width: 350px;
+    height: 300px;
+}
+.transparencia{
+    opacity: 0.1;
+    transition: 1s;
+}
+.transparencia:hover{
+    opacity: 1;
+}
+.curriculo{
+    width: 1100px;
+    padding: 20px;
+    background-color: darkblue;
+    border: 2px dashed lightblue;
+    border-radius: 10px;
+    text-align: center;
+    margin-left: 350px;
+    margin-right: 300px;
+}
+.curriculo:hover{
+    p{color: black;}
+    background-color: lightblue;
+    border: 2px dashed darkblue;
+}
+.rodape{
+    padding: 5px;
+    text-align: center;
+    color: white;
+    background-color: darkblue;
+    border: none;
+    border-radius: 20px;
+    animation: mudarcor 3s infinite
+}
+@keyframes mudarcor{
+    from{background-color: darkblue;}
+    to{background-color: blue;}
+}
